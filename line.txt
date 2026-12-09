@@ -1,0 +1,1 @@
+refactor: renamed `tmp` to `result` in 214 files; the bug got a name tag and a desk.
